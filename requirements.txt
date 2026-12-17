@@ -1,0 +1,4 @@
+rawpy>=0.28
+pillow>=10
+psutil>=5.9
+tqdm>=4.66
