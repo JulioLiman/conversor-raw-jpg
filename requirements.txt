@@ -1,4 +1,5 @@
 rawpy>=0.28
 pillow>=10
+pillow-heif>=0.16
 psutil>=5.9
 tqdm>=4.66
